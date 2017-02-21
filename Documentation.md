@@ -2,86 +2,59 @@
 
 Upload the plugin folder to your WordPress plugin directory     ( /wp-content/plugins/ ). Activate plugin via your WordPress admin panel and start working.
 
-Create file fields.php in your current actived theme directory and fill it with your fields.
-
-Developer version:
-
-If you want Developer version ( for integration into your theme or plugin ), just copy folder options to your theme or plugin directory and paste following code ( for example in functions.php if theme used ).
-
-You should define YOUR_PREFIX constant if use framework for plugin development!
-
-/**
- * Init Panda Options Framework
- */
-
-/* Uncomment in plugin development */
-
-// define( 'YOUR_PREFIX', 'your_project_name' );
-
-include_once( 'options/options.php' );
-
-add_action( 'init', 'pof_init_yourprefix_1234' );
-
-function pof_init_yourprefix_1234() {
-				
-	$fields = include_once( 'options/fields.php' );
-	
-	$ops = new Panda_Options( $fields );
-	
-	/* Uncomment in plugin development */
-	
-	// $ops = new Panda_Options( $fields, YOUR_PREFIX ); 
-
-}
-
-/**
- * End Panda Options Framework
- */
-This code will add Theme Options menu item under Appearance menu.
+This plugin adds Theme Options menu item under Appearance menu.
 
 There are few methods that you can use to customize your options panel. All of those should be placed inside init function after options object initialization! In Plugin version you can uncomment those in Wordpress Editor.
 
-Customize Menu Item
+## Customize Menu Item
 
 Customize menu item of your options panel: Menu Name, Menu Title, Menu Icon (Wordpress Dashicons or URL to icon), Top Level Menu flag ( default: false )
 
 $ops->menu( 'Menu name', 'Menu title', 'dashicons-star-filled', true );
-Set Logo
+
+## Set Logo
 
 Setting custom logo of your panel: Logo Url, Logo Alignment (left, right or center by default), Logo Width (integer), Logo Height (integer)
 
 $ops->set_logo( $currentBaseUrl . 'logo.png', 'center', 200, 140 );
-Content Maximum Width
+
+## Content Maximum Width
 
 Max Width of options page (CSS value used).
 
 $ops->content_max_width( '100%' );
-Fields Maximum Width
+
+## Fields Maximum Width
 
 Max Width of options fields (CSS value used).
 
 $ops->fields_max_width( '680px' );
-Title Field Width
+
+## Title Field Width
 
 Width of fields titles (CSS value used, '20%' by default).
 
 $ops->title_width( '140px' );
-Content Alignment
+
+## Content Alignment
 
 Content alignment of all fields, sections and buttons: left, right or center.
 
 $ops->content_align( 'left' );
-Hide first section
+
+## Hide first section
 
 Hide first section if only ona section appears (True by default).
 
 $ops->first_section_hidden( false );	
-Hide admin status bar
+
+## Hide admin status bar
 
 Hide admin status bar that prints messages from ajax on top (False by default).
 
 $ops->status_bar_hidden( true );
-Create fields:
+
+# Create fields:
 
 After setup you must create your fields array.
 
