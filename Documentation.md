@@ -10,13 +10,7 @@ There are few methods that you can use to customize your options panel. All of t
 
 Customize menu item of your options panel: Menu Name, Menu Title, Menu Icon (Wordpress Dashicons or URL to icon), Top Level Menu flag ( default: false )
 
-
-
-
-$ops->menu( 'Menu name', 'Menu title', 'dashicons-star-filled', true );
-
-
-
+<code>$ops->menu( 'Menu name', 'Menu title', 'dashicons-star-filled', true );</code>
 
 ### Set Logo
 
