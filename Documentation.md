@@ -1,9 +1,6 @@
-Setup
-U Themes Options avaliable in two versions: Plugin and Developer
+# Setup
 
-Plugin version:
-
-Upload the plugin folder to your WordPress plugin directory ( /wp-content/plugins/ ). Activate plugin via your WordPress admin panel and start working.
+Upload the plugin folder to your WordPress plugin directory     ( /wp-content/plugins/ ). Activate plugin via your WordPress admin panel and start working.
 
 Create file fields.php in your current actived theme directory and fill it with your fields.
 
