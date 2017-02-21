@@ -28,7 +28,7 @@ Max Width of options page (CSS value used).
 
 Max Width of options fields (CSS value used).
 
-<code>$ops->fields_max_width    ( '680px' );</code>
+<code>$ops->fields_max_width     ( '680px' );</code>
 
 ### Title Field Width
 
