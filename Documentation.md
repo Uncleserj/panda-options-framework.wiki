@@ -28,7 +28,7 @@ Max Width of options page (CSS value used).
 
 Max Width of options fields (CSS value used).
 
-<code>$ops->fields_max_width     ( '680px' );</code>
+<code>$ops->fields_max_width( '680px' );</code>
 
 ### Title Field Width
 
@@ -55,7 +55,7 @@ After setup you must create your fields array.
 In our example we have file fields.php.
 
 This is the minimum configuration of fields (fields.php):
-<code>
+
 // File fields.php
 
 $fields_custom = array();
@@ -67,10 +67,9 @@ $fields_custom[] =
 );
   
 return $fields_custom;
-</code>
+
 File <code>fields.php</code> must contains minimum one array of field with type section, by default first section title is Main. It can be renamed. All fields arrays after this section and before another one are children of current section.
 
-<code>
 // File fields.php
 
 $fields_custom = array();
@@ -98,7 +97,6 @@ $fields_custom[] =
 
 return $fields_custom;
 ?>
-</code>
 
 In this example we have two sections and in each section we have one title.
 
@@ -112,14 +110,13 @@ There are a lot of fields with array options. All of them require you to set typ
 
 ### title
 Simple title with optional subtitle and alignment settings
-<code>
+
 $fields_custom[] = array(
   'type' => 'title',
   'title' => 'Your Title', // required
   'sub' => 'Your SubTitle', // (optional)
   'align' => 'center' // or left, right (optional)
 );
-</code>
 
 ###divider
 
