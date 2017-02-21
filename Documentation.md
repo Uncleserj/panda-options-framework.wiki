@@ -16,37 +16,37 @@ Customize menu item of your options panel: Menu Name, Menu Title, Menu Icon (Wor
 
 Setting custom logo of your panel: Logo Url, Logo Alignment (left, right or center by default), Logo Width (integer), Logo Height (integer)
 
-$ops->set_logo( $currentBaseUrl . 'logo.png', 'center', 200, 140 );
+<code>$ops->set_logo( $currentBaseUrl . 'logo.png', 'center', 200, 140 );</code>
 
 ### Content Maximum Width
 
 Max Width of options page (CSS value used).
 
-$ops->content_max_width( '100%' );
+<code>$ops->content_max_width( '100%' );</code>
 
 ### Fields Maximum Width
 
 Max Width of options fields (CSS value used).
 
-$ops->fields_max_width( '680px' );
+<code>$ops->fields_max_width( '680px' );</code>
 
 ### Title Field Width
 
 Width of fields titles (CSS value used, '20%' by default).
 
-$ops->title_width( '140px' );
+<code>$ops->title_width( '140px' );</code>
 
 ### Hide first section
 
 Hide first section if only ona section appears (True by default).
 
-$ops->first_section_hidden( false );	
+<code>$ops->first_section_hidden( false );</code>
 
 ### Hide admin status bar
 
 Hide admin status bar that prints messages from ajax on top (False by default).
 
-$ops->status_bar_hidden( true );
+<code>$ops->status_bar_hidden( true );</code>
 
 # Create fields:
 
@@ -56,6 +56,7 @@ In our example we have file fields.php.
 
 This is the minimum configuration of fields (fields.php):
 
+<code>
 // File fields.php
 
 $fields_custom = array();
@@ -67,8 +68,11 @@ $fields_custom[] =
   );
   
 return $fields_custom;
-File fields.php must contains minimum one array of field with type section, by default first section title is Main. It can be renamed. All fields arrays after this section and before another one are children of current section.
+</code>
 
+File <code>fields.php</code> must contains minimum one array of field with type section, by default first section title is Main. It can be renamed. All fields arrays after this section and before another one are children of current section.
+
+<code>
 // File fields.php
 
 $fields_custom = array();
@@ -96,34 +100,37 @@ $fields_custom[] =
 
 return $fields_custom;
 ?>
-In this example we have two sections and in each section we have one title.
+</code>
 
-In developer version you can edit fields.php directly.
+In this example we have two sections and in each section we have one title.
 
 If you use plugin version, edit field.php in Wordpress Plugin Editor.
 
-In options folder you can find fields_demo.php file - demo fields! Just include those in init function.
+# Fields
 
-Fields
 There are a lot of fields with array options. All of them require you to set type key of field array!
 
-Simple types:
+## Simple types:
 
-title
+### title
 Simple title with optional subtitle and alignment settings
-
+<code>
 $fields_custom[] = array(
   'type' => 'title',
   'title' => 'Your Title', // required
   'sub' => 'Your SubTitle', // (optional)
   'align' => 'center' // or left, right (optional)
 );
-divider
-Simple divider
+</code>
 
+###divider
+
+Simple divider
+<code>
 $fields_custom[] = array(
   'type' => 'divider'
 );
+</code>
 html
 HTML block with allowed tags
 
