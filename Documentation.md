@@ -60,6 +60,9 @@ This is the minimum configuration of fields (fields.php):
 
 ` $fields_custom = array();
 
+
+
+
 ` $fields_custom[] =
 `  array (
 `    'type' => 'section',
