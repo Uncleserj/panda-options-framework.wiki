@@ -1,6 +1,6 @@
 # Setup
 
-Upload the plugin folder to your WordPress plugin directory ( <code>/wp-content/plugins/</code> ). Activate plugin via your WordPress admin panel and start working.
+Upload the plugin folder to your WordPress plugin directory ( <code>/wp-content/plugins/</code> ). Activate plugin via WordPress admin panel and start working.
 
 This plugin adds Theme Options menu item under Appearance menu.
 
@@ -52,9 +52,9 @@ Hide admin status bar that prints messages from ajax on top (False by default).
 
 After setup you must create your fields array.
 
-In our example we have file fields.php.
+In our example we have file <code>fields.php</code>.
 
-This is the minimum configuration of fields (fields.php):
+This is the minimum configuration of fields:
 
 <pre>
 // File fields.php
@@ -467,4 +467,4 @@ Usage: <code>[ops option_name]</code>
 
 
 # Demo
-Check out this demo : http://app.serj.pro/panda
+Check out this demo : http://app.serj.pro/panda/
