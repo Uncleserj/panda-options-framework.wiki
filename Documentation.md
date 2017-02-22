@@ -56,6 +56,8 @@ In our example we have file fields.php.
 
 This is the minimum configuration of fields (fields.php):
 
+<pre>
+
 // File fields.php
 
 $fields_custom = array();
@@ -67,6 +69,7 @@ $fields_custom[] =
 );
   
 return $fields_custom;
+</pre>
 
 File <code>fields.php</code> must contains minimum one array of field with type section, by default first section title is Main. It can be renamed. All fields arrays after this section and before another one are children of current section.
 
