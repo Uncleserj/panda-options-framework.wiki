@@ -20,7 +20,11 @@ Customize menu item of your options panel: Menu Name, Menu Title, Menu Icon (Wor
 
 Setting custom logo of your panel: Logo Url, Logo Alignment (left, right or center by default), Logo Width (integer), Logo Height (integer)
 
-<code>$ops->set_logo( $currentBaseUrl . 'logo.png', 'center', 200, 140 );</code>
+<pre>
+// logo.png must be located in active theme folder in this example
+
+$ops->set_logo( get_template_directory_uri() . '/logo.png', 'center', 200, 140 );
+</pre>
 
 ### Content Maximum Width
 
@@ -118,6 +122,15 @@ There are a lot of fields with array options. All of them require you to set typ
 
 ## Simple types:
 
+### logo
+Another way to set default logo
+<pre>
+$fields_custom[] = array(
+  'type' => 'logo',
+  'url' => get_template_directory_uri() . '/path_to_img_in_theme_folder', // required, based on active theme folder uri
+  'align' => 'center' // or left, right (optional)
+);
+</pre>
 ### title
 Simple title with optional subtitle and alignment settings
 <pre>
@@ -126,6 +139,8 @@ $fields_custom[] = array(
   'title' => 'Your Title', // required
   'sub' => 'Your SubTitle', // (optional)
   'align' => 'center' // or left, right (optional)
+  'width' => '100%' // Logo width (optional)
+  'height' => 'auto' // Logo height (optional)
 );
 </pre>
 ### divider
@@ -471,4 +486,4 @@ Usage: <code>[ops option_name]</code>
 
 
 # Demo
-Check out this demo : http://app.serj.pro/panda/
+Check out this demo : http://stdance.ru/
