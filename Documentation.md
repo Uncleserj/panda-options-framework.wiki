@@ -6,19 +6,19 @@
 
 Upload the plugin folder to your WordPress plugin directory ( <code>/wp-content/plugins/</code> ). Activate plugin via WordPress admin panel and start working.
 
-This plugin adds Theme Options menu item under Appearance menu.
+This plugin adds **Theme Options** menu item under Appearance menu.
 
 There are few methods that you can use to customize your options panel. All of those should be placed inside init function after options object initialization! In Plugin version you can uncomment those in Wordpress Editor.
 
 ## Customize Menu Item
 
-Customize menu item of your options panel: Menu Name, Menu Title, Menu Icon (Wordpress Dashicons or URL to icon), Top Level Menu flag ( default: false )
+Customize menu item of your options panel: **Menu Name**, **Menu Title**, **Menu Icon** (Wordpress Dashicons or URL to icon), **Top Level Menu** flag ( default: false )
 
 <code>$ops->menu( 'Menu name', 'Menu title', 'dashicons-star-filled', true );</code>
 
 ### Set Logo
 
-Setting custom logo of your panel: Logo Url, Logo Alignment (left, right or center by default), Logo Width (integer), Logo Height (integer)
+Setting custom logo of your panel: **Logo Url**, **Logo Alignment** (left, right or center by default), **Logo Width** (integer), **Logo Height** (integer)
 
 <pre>
 // logo.png must be located in active theme folder in this example
@@ -28,31 +28,31 @@ $ops->set_logo( get_template_directory_uri() . '/logo.png', 'center', 200, 140 )
 
 ### Content Maximum Width
 
-Max Width of options page (CSS value used).
+**Max Width** of options page (CSS value used).
 
 <code>$ops->content_max_width( '100%' );</code>
 
 ### Fields Maximum Width
 
-Max Width of options fields (CSS value used).
+**Max Width** of options fields (CSS value used).
 
 <code>$ops->fields_max_width( '680px' );</code>
 
 ### Title Field Width
 
-Width of fields titles (CSS value used, '20%' by default).
+**Width** of fields titles (CSS value used, '20%' by default).
 
 <code>$ops->title_width( '140px' );</code>
 
 ### Hide first section
 
-Hide first section if only ona section appears (True by default).
+**Hide first section** if only one section appears (True by default).
 
 <code>$ops->first_section_hidden( false );</code>
 
 ### Hide admin status bar
 
-Hide admin status bar that prints messages from ajax on top (False by default).
+**Hide admin status bar** that prints messages from ajax on top (False by default).
 
 <code>$ops->status_bar_hidden( true );</code>
 
