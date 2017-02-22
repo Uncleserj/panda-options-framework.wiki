@@ -1,6 +1,6 @@
 # Setup
 
-Upload the plugin folder to your WordPress plugin directory ( /wp-content/plugins/ ). Activate plugin via your WordPress admin panel and start working.
+Upload the plugin folder to your WordPress plugin directory ( <code>/wp-content/plugins/</code> ). Activate plugin via your WordPress admin panel and start working.
 
 This plugin adds Theme Options menu item under Appearance menu.
 
