@@ -171,9 +171,9 @@ $fields_custom[] = array(
 
 ## General types:
 
-text
+### text
 TextField with placeholder and description
-
+<pre>
 $fields_custom[] = array(
   'type' => 'text',
   'name' => 'unique_name', // required
@@ -182,9 +182,10 @@ $fields_custom[] = array(
   'placeholder' => 'Placeholder', // (optional)
   'std' => 'Default Value' // (optional)
 );
-textarea
+</pre>
+### textarea
 TextArea with placeholder and description
-
+<pre>
 $fields_custom[] = array(
   'type' => 'textarea',
   'name' => 'unique_name', // required
@@ -193,9 +194,10 @@ $fields_custom[] = array(
   'placeholder' => 'Placeholder', // (optional)
   'std' => 'Default Value' // (optional)
 );
-checkbox
+</pre>
+### checkbox
 Simple checkbox with custom description
-
+<pre>
 $fields_custom[] = array(
   'type' => 'checkbox',
   'name' => 'unique_name', // required
@@ -203,9 +205,10 @@ $fields_custom[] = array(
   'desc' => 'Value of CheckBox', // (optional)
   'std' => '1' // 1 or 0 (optional)
 );
-checkboxes
+</pre>
+### checkboxes
 Group of checkboxes
-
+<pre>
 $fields_custom[] = array(
   'type' => 'checkboxes',
   'name' => 'unique_name', // required
@@ -217,9 +220,10 @@ $fields_custom[] = array(
   ),
   'std' => array( '0' => 1, '2' => 1, ) // Values Keys (optional)
 );
-radio
+</pre>
+### radio
 Radio buttons
-
+<pre>
 $fields_custom[] = array(
   'type' => 'radio',
   'name' => 'unique_name', // required
@@ -231,9 +235,10 @@ $fields_custom[] = array(
   ),
   'std' => '0' // Values Key (optional)
 );
-tabs
+</pre>
+### tabs
 Tabs like radio buttons
-
+<pre>
 $fields_custom[] = array(
   'type' => 'tabs',
   'name' => 'unique_name', // required
@@ -245,9 +250,10 @@ $fields_custom[] = array(
   ),
   'std' => '0' // Values Key (optional) (optional)
 );
-stars
+</pre>
+### stars
 Stars with custom quantity of elements
-
+<pre>
 $fields_custom[] = array(
   'type' => 'stars',
   'name' => 'unique_name', // required
@@ -256,9 +262,10 @@ $fields_custom[] = array(
   'desc' => 'Stars system', // (optional)
   'std' => '0' // 0 to count(stars)-1 (optional)
 );
-imageradio
+</pre>
+### imageradio
 Images like radio buttons
-
+<pre>
 $fields_custom[] = array(
   'type' => 'imageradio',
   'name' => 'unique_name', // required
@@ -271,9 +278,10 @@ $fields_custom[] = array(
   'desc' => 'Description', // (optional)
   'std' => '0' // Urlvalues Key (optional) (optional)
 );
-switch
+</pre>
+### switch
 Simple switch with description
-
+<pre>
 $fields_custom[] = array(
   'type' => 'switch',
   'name' => 'unique_name', // required
@@ -281,11 +289,12 @@ $fields_custom[] = array(
   'desc' => 'Value of Switch', // (optional)
   'std' => '1' // 0 or 1 (optional)
 );
-Selectable types:
+</pre>
+## Selectable types:
 
-select
+### select
 Basic select field with custom values
-
+<pre>
 $fields_custom[] = array(
   'type' => 'select',
   'name' => 'unique_name', // required
@@ -298,9 +307,10 @@ $fields_custom[] = array(
   'desc' => 'Description of Select', // (optional)
   'std' => '0' // Values Key (optional)
 );
-categories
+</pre>
+### categories
 Wordpress Categories select field that returns id of selected category
-
+<pre>
 $fields_custom[] = array(
   'type' => 'categories',
   'name' => 'unique_name', // required
@@ -308,9 +318,10 @@ $fields_custom[] = array(
   'desc' => 'Description of Categories', // (optional)
   'std' => '1' // ID (optional)
 );
-tags
+</pre>
+### tags
 Wordpress Tags select field that returns id of selected tag
-
+<pre>
 $fields_custom[] = array(
   'type' => 'tags',
   'name' => 'unique_name', // required
@@ -318,20 +329,22 @@ $fields_custom[] = array(
   'desc' => 'Description of Tags', // (optional)
   'std' => '1' // ID (optional)
 );
-taxonomy
+</pre>
+### taxonomy
 Wordpress Custom Taxonomy select field that returns id of selected taxonomy (Category by default)
-
+<pre>
 $fields_custom[] = array(
   'type' => 'taxonomy',
   'name' => 'unique_name', // required
-  'title' => 'Wordpress Categories Title', // required
+  'title' => 'Wordpress Taxonomy Title', // required
   'tax' => 'taxonomy_name', // (optional) (Category by default)
-  'desc' => 'Description of Categories', // (optional)
+  'desc' => 'Description of Taxonomy', // (optional)
   'std' => '1' // ID (optional)
 );
-posts
+</pre>
+### posts
 Wordpress Posts select field that returns id of selected post of custom post type (Post by default)
-
+<pre>
 $fields_custom[] = array(
   'type' => 'posts',
   'name' => 'unique_name', // required
@@ -340,9 +353,10 @@ $fields_custom[] = array(
   'desc' => 'Description of Posts', // (optional)
   'std' => '1' // ID (optional)
 );
-pages
+</pre>
+### pages
 Wordpress Pages select field that returns id of selected page
-
+<pre>
 $fields_custom[] = array(
   'type' => 'pages',
   'name' => 'unique_name', // required
@@ -350,20 +364,22 @@ $fields_custom[] = array(
   'desc' => 'Description of Pages', // (optional)
   'std' => '1' // ID (optional)
 );
-googlefont
+</pre>
+### googlefont
 GoogleFont fields with color, family, weight and size options
-
+<pre>
 $fields_custom[] = array(
   'type' => 'googlefont',
   'name' => 'unique_name', // required and used for css (creates css class .unique_name)
-  'title' => 'Wordpress Pages Title', // required
-  'desc' => 'Description of Pages' // (optional)
+  'title' => 'Wordpress GoogleFont Title', // required
+  'desc' => 'Description of GoogleFont' // (optional)
 );
-Advanced fields:
+</pre>
+## Advanced fields:
 
-colorpicker
+### colorpicker
 Wordpress ColorPicker for choosing colors
-
+<pre>
 $fields_custom[] = array(
   'type' => 'colorpicker',
   'name' => 'unique_name', // required
@@ -371,9 +387,10 @@ $fields_custom[] = array(
   'desc' => 'Description of ColorPicker', // (optional)
   'std' => '#ff0000' // Default HEX Color Value (optional)
 );
-slider
+</pre>
+### slider
 Slider field with custom minimum, maximum, step and sign values
-
+<pre>
 $fields_custom[] = array(
   'type' => 'slider',
   'name' => 'unique_name', // required
@@ -385,9 +402,10 @@ $fields_custom[] = array(
   'sign' => '%', // String (optional)
   'std' => '10' // Default value (optional)
 );
-knob
+</pre>
+### knob
 Knob field with custom minimum, maximum, step and sign values
-
+<pre>
 $fields_custom[] = array(
   'type' => 'knob',
   'name' => 'unique_name', // required
@@ -399,18 +417,20 @@ $fields_custom[] = array(
   'sign' => '%', // String (optional)
   'std' => '10' // Default value (optional)
 );
-uploader
+</pre>
+### uploader
 Wordpress uploader field that returns url of uploaded image
-
+<pre>
 $fields_custom[] = array(
   'type' => 'uploader',
   'name' => 'unique_name', // required
   'title' => 'Uploader Title', // required
   'desc' => 'Description of Uploader' // (optional)
 );
-editor
+</pre>
+### editor
 Wordpress Editor
-
+<pre>
 $fields_custom[] = array(
   'type' => 'editor',
   'name' => 'unique_name', // required
@@ -419,34 +439,32 @@ $fields_custom[] = array(
   'desc' => 'Description of Editor', // (optional)
   'std' => 'Default Value' // (optional)
 );
-Backup options:
+</pre>
+## Backup options:
 
-backup
+### backup
 Backup functionality that allow to create backups, restore backups, insert encoded options
-
+<pre>
 $fields_custom[] = array(
   'type' => 'backup',
   'title' => 'Wordpress Backup Title', // required
   'desc' => 'Description of Backup' // (optional)
 );
-Usage
-To get option value just use function get_ops():
+</pre>
+# Usage
+To get option value just use function <code>get_ops()</code>:
+<pre>
+get_ops( 'option_name' );
+</pre>
+To print option value use function <code>the_ops()</code>:
+<pre>
+the_ops( 'option_name' );
+</pre>
 
-get_ops( 'option_name', YOUR_PREFIX );
-To print option value use function the_ops():
+Panda Options Framework provides shortcode <code>[ops]</code> to print option value in wordpress content.
 
-the_ops( 'option_name', YOUR_PREFIX );
-Those functions provided in options.php.
+Usage: <code>[ops option_name]</code>
 
-Panda Options Framework provides shortcode [ops] to print option value in wordpress content.
 
-Usage (in theme development): [ops option_name]
-
-Usage (in plugin development): [ops option_name options_prefix]
-
-Demo
-Check out this demo : http://stdance.ru/
-
-Login: demo
-
-Password: demo
+# Demo
+Check out this demo : http://app.serj.pro/panda
