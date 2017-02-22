@@ -82,16 +82,19 @@ $fields_custom[] =
     'type' => 'section',
     'title' => 'First section',
   );
+
 $fields_custom[] =
   array (
     'type' => 'title',
     'title' => 'Title in first section,
   );
+
 $fields_custom[] =
   array (
     'type' => 'section',
     'title' => 'Second section',
   );
+
 $fields_custom[] =
   array (
     'type' => 'title',
@@ -113,7 +116,7 @@ There are a lot of fields with array options. All of them require you to set typ
 
 ### title
 Simple title with optional subtitle and alignment settings
-</pre>
+<pre>
 $fields_custom[] = array(
   'type' => 'title',
   'title' => 'Your Title', // required
@@ -121,48 +124,52 @@ $fields_custom[] = array(
   'align' => 'center' // or left, right (optional)
 );
 </pre>
-###divider
-
+### divider
 Simple divider
-<code>
+<pre>
 $fields_custom[] = array(
   'type' => 'divider'
 );
-</code>
-html
+</pre>
+### html
 HTML block with allowed tags
-
+<pre>
 $fields_custom[] = array(
   'type' => 'html',
   'html' => 'Your HTML content' // with tags
 );
-infobox
+</pre>
+### infobox
 InfoBox with title and HTML content
-
+<pre>
 $fields_custom[] = array(
   'type' => 'infobox',
   'title' => 'Your Title', // required
   'align' => 'center', // or left, right (optional)
   'html' => 'Your HTML content'
 );
-image
+</pre>
+### image
 Image from custom url with alignment settings
-
+<pre>
 $fields_custom[] = array(
   'type' => 'image',
   'align' => 'center', // or left, right (optional)
   'url' => '#' // required
 );
-iframe
+</pre>
+### iframe
 iFrame block
-
+<pre>
 $fields_custom[] = array(
   'type' => 'iframe',
   'url' => 'http://some-url.com/' // required
   'width' => '100%' // iFrame width (100% by default)
   'height' => '400px' // iFrame height (400px by default)
 );
-General types:
+</pre>
+
+## General types:
 
 text
 TextField with placeholder and description
