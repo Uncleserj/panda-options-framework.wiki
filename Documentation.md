@@ -57,7 +57,6 @@ In our example we have file fields.php.
 This is the minimum configuration of fields (fields.php):
 
 <pre>
-
 // File fields.php
 
 $fields_custom = array();
@@ -73,6 +72,7 @@ return $fields_custom;
 
 File <code>fields.php</code> must contains minimum one array of field with type section, by default first section title is Main. It can be renamed. All fields arrays after this section and before another one are children of current section.
 
+<pre>
 // File fields.php
 
 $fields_custom = array();
@@ -99,11 +99,11 @@ $fields_custom[] =
   );
 
 return $fields_custom;
-?>
+</pre>
 
 In this example we have two sections and in each section we have one title.
 
-If you use plugin version, edit field.php in Wordpress Plugin Editor.
+If you use plugin version, edit <code>field.php</code> in Wordpress Plugin Editor.
 
 # Fields
 
@@ -113,14 +113,14 @@ There are a lot of fields with array options. All of them require you to set typ
 
 ### title
 Simple title with optional subtitle and alignment settings
-
+</pre>
 $fields_custom[] = array(
   'type' => 'title',
   'title' => 'Your Title', // required
   'sub' => 'Your SubTitle', // (optional)
   'align' => 'center' // or left, right (optional)
 );
-
+</pre>
 ###divider
 
 Simple divider
