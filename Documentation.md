@@ -483,7 +483,3 @@ the_ops( 'option_name' );
 Panda Options Framework provides shortcode <code>[ops]</code> to print option value in wordpress content.
 
 Usage: <code>[ops option_name]</code>
-
-
-# Demo
-Check out this demo : http://stdance.ru/
